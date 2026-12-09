@@ -1,0 +1,33 @@
+/* Universal selector: text colour of all elements */
+* {
+    color: darkgrey;
+}
+
+/* Grouping selector: background of heading and all paragraphs */
+h1, p {
+    background-color: lightgrey;
+}
+
+/* ID selector: background of the main heading */
+#main-heading {
+    background-color: lightblue;
+}
+
+/* Class selector: background of the event information section */
+.event-section {
+    background-color: lightyellow;
+}
+
+/* Element selector: text colour of all paragraphs */
+p {
+    color: darkgreen;
+}
+
+/* Span highlights */
+.event-name {
+    color: blue;
+}
+
+.venue {
+    color: red;
+}
